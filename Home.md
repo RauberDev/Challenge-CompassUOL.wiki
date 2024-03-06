@@ -84,3 +84,69 @@ Os códigos de status HTTP indicam o resultado de uma solicitação feita a uma 
 ``
 503 (Service Unavailable): O servidor não está pronto para manipular a requisição Causas comuns são um servidor em manutenção ou sobrecarregado. Note que junto a esta resposta, uma página amigável explicando o problema deveria ser enviada. Esta resposta deve ser usada para condições temporárias e o cabeçalho HTTP Retry-After deverá, se possível, conter o tempo estimado para recuperação do serviço. O webmaster deve também tomar cuidado com os cabeçalhos relacionados com o cache que são enviados com esta resposta, já que estas respostas de condições temporárias normalmente não deveriam ser postas em cache.
 ``
+
+### Conceitos HTTP, API REST & JSON:
+
+* HTTP é a sigla para Hypertext Transfer Protocol, ou Protocolo de Transferência de Hipertexto. Esse é o principal protocolo responsável pela transferência de dados na Internet, criando as bases necessárias para a conexão entre um cliente e um servidor.
+
+* A API REST é uma interface que dois sistemas de computador usam para trocar informações de forma segura pela internet. A maioria das aplicações de negócios precisa se comunicar com outras aplicações internas e de terceiros para executar várias tarefas.
+
+* É um formato de dados leve e de fácil leitura utilizado para troca de informações entre sistemas computacionais. Ele é frequentemente usado para transmitir dados entre um servidor e um cliente em aplicações web e móveis, embora também seja utilizado em diversos outros contextos.
+
+### Definição de Pronto e Definição de feito (DoR e DoD)
+
+DOR - Definition of Ready
+
+O DOR, trata-se de uma listagem de requisitos que determinada história ou tarefa necessita para que possa estar apta a entrar no backlog da Sprint. Normalmente essa lista fica vinculada a tarefa e cada item é marcado com check se está atendido ou não.
+
+DOD - Definition of Done
+
+Ajuda o time a elencar os pontos necessários para que uma determinada tarefa seja classificada como concluída. Não existe uma definição de pronto oficial que deve ser seguida por todas as organizações e equipes de desenvolvimento, até porque, cada produto tem sua complexidade.
+
+## Dia 2: Testes Estáticos (Swagger)
+
+Swagger, o que é?
+
+O Swagger é, basicamente, um conjunto de ferramentas que nos ajuda a fazer o design, ou seja, fazer a modelagem, a documentar e até gerar código para desenvolvimento de APIs.
+
+![swagger](https://github.com/RauberDev/Sprint-1/assets/123962523/04835763-f6d6-4775-a382-3240ac8ddb24)
+
+## Dia 3: Tipos de erros, validações e boas práticas em testes de API
+
+### Validações e Boas práticas para testes de APIs
+
+No primeiro vídeo fiz um teste básico para aprender a fazer o uso do Postman, pois eu nunca havia ouvido falar desse aplicativo. E no teste ocorreu tudo certo, desde os links usados corretamente onde estava com o status 200 (OK) e o link errado que aparecia o status 404 (Not Found) e o status 401 (Unauthorized) quando usei o link da Compass.
+
+No segundo vídeo foi apresentado as Boas práticas para testar APIs
+
+* Entender o projeto
+
+![entenderoprojeto](https://github.com/RauberDev/Sprint-1/assets/123962523/1eb35757-ced1-47b6-a198-92fb76f4cbdf)
+
+* Documentação
+
+![endpoints](https://github.com/RauberDev/Sprint-1/assets/123962523/47e0fd73-5ff2-46a8-9735-8014542cd954)
+
+* Validação
+
+![validação](https://github.com/RauberDev/Sprint-1/assets/123962523/0f4d9883-21f9-4e72-b8ed-96ba48f04c58)
+
+* Segurança
+
+![segurança](https://github.com/RauberDev/Sprint-1/assets/123962523/d28ec10c-e0a2-4bbb-844d-eabc4e6753e1)
+
+No terceiro vídeo foi ensinado a como fazer Testes Funcionais em API Rest
+
+No quarto vídeo foi ensinado os Tipos de erros (Back-End)
+
+* Gravidade
+
+* Prioridade
+
+* Risco
+
+* Causado por documentação
+
+* Causado por massa de dados
+
+
