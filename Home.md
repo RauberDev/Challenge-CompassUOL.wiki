@@ -216,3 +216,10 @@ Vídeo 1, 2: Cobertura de testes API e Como cobrir a Cobertura de Testes de API 
 Ambos os vídeos apresentam como fazer o uso do aplicativo Postman e o aplicativo ServeRest
 
 * [Medium](https://medium.com/revista-dtar/como-verificar-a-cobertura-de-testes-da-api-rest-9e2f745564b)
+
+Testes candidatos à automação
+
+Fluxos:
+
+Comunicação franca e honesta com o cliente;
+
