@@ -206,3 +206,13 @@ Em que situação o tema é útil:
 Trata-se de uma prática regular na engenharia de software e ajuda na elaboração de um plano de teste, na definição dos itens que devem compor esse plano e justifica sua necessidade num processo de desenvolvimento de software.
 
 * [DevMedia](https://www.devmedia.com.br/plano-de-teste-um-mapa-essencial-para-teste-de-software/13824)
+
+## Dia 5: Cobertura de testes de APIs & Testes candidatos à automação
+
+Um ponto importante que nós, enquanto QAs, precisamos prestar muita atenção é no levantamento de dados e métricas para avaliar e informar o time acerca da saúde do sistema baseado em fatos. Imagine o seu grau de maturidade a poder informar para o PO e demais colegas a porcentagem de cobertura dos testes, porcentagem relativa da cobertura de automação e a porcentagem sobre o que foi priorizado!
+
+Vídeo 1, 2: Cobertura de testes API e Como cobrir a Cobertura de Testes de API Rest?
+
+Ambos os vídeos apresentam como fazer o uso do aplicativo Postman e o aplicativo ServeRest
+
+* [Medium](https://medium.com/revista-dtar/como-verificar-a-cobertura-de-testes-da-api-rest-9e2f745564b)
