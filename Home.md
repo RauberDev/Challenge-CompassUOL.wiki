@@ -149,4 +149,60 @@ No quarto vídeo foi ensinado os Tipos de erros (Back-End)
 
 * Causado por massa de dados
 
+## Dia 4: Planejamento de testes
 
+O planejamento de testes é uma etapa muito importante para todo processo de testes, é nele que realizamos o planejamento e deixamos claro para todo time as estratégias que serão seguidas durante a modelagem e execução dos testes
+
+Vídeo 1, 2 e 3: Os processos de teste
+
+1- Planejamento do teste;
+
+2- Monitoramento e controle do teste;
+
+3- Análise do teste;
+
+4- Modelagem do teste;
+
+5- Implementação do teste;
+
+6- Execução do teste;
+
+7- Conclusão do teste.
+
+Sugestão de conteúdo de plano de teste:
+
+1- Nome do projeto;
+
+2- Resumo;
+
+3- Pessoas envolvidas;
+
+4- Funcionalidades ou Módulos a serem testados;
+
+5- Local dos testes;
+
+6- Recursos necessários;
+
+7- Critérios usados;
+
+8- Riscos;
+
+9- Cronograma;
+
+10- Como os resultados do teste serão divulgados.
+
+Esses três vídeos apresentam o que são planejamentos de testes e no segundo vídeo são demonstrados exemplos do que deve ser feito.
+
+### Planos de teste:
+
+Do que se trata? Se trata de um plano de teste de software, destacando sua importância no processo de desenvolvimento de software, mostrando como elaborá-lo e exemplificando os itens que devem compor o referido documento.
+
+Para que serve:
+
+Orientar o gerente de projeto e/ou líder da equipe de teste na elaboração de um plano de teste para um sistema de software.
+
+Em que situação o tema é útil:
+
+Trata-se de uma prática regular na engenharia de software e ajuda na elaboração de um plano de teste, na definição dos itens que devem compor esse plano e justifica sua necessidade num processo de desenvolvimento de software.
+
+* [DevMedia](https://www.devmedia.com.br/plano-de-teste-um-mapa-essencial-para-teste-de-software/13824)
