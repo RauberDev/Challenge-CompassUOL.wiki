@@ -219,7 +219,15 @@ Ambos os vídeos apresentam como fazer o uso do aplicativo Postman e o aplicativ
 
 Testes candidatos à automação
 
-Fluxos:
+Como selecionar os testes candidatos a automacao
 
-Comunicação franca e honesta com o cliente;
+1-comunicacao franca e honesta com o cliente;
+
+2-elaborar uma lista de prioridades vinculadas ao segmento vinculado a aplicacao do cliente;
+
+3-identificar os riscos ou seja, quais partes da aplicacao tem um risco maior.
+
+No ultimo video apresenta um fluxo completo de compras.
+
+Realizei todos os testes exatamente igual ao video e todos funcionaram perfeitamente.
 
