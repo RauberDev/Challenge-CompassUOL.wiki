@@ -231,3 +231,5 @@ No ultimo video apresenta um fluxo completo de compras.
 
 Realizei todos os testes exatamente igual ao video e todos funcionaram perfeitamente.
 
+![jira](https://github.com/RauberDev/Sprint-1/assets/123962523/be65f6cb-a65b-4bc4-ad8c-10f7af87899d)
+
