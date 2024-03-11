@@ -323,7 +323,13 @@ O vídeo 5 apresenta a priorização dentro de demandas. Dentro de cada demanda 
 
 ![passo6](https://github.com/RauberDev/Sprint-1/assets/123962523/d1fbab2c-c9b9-40b7-884f-b61c41dca8a7)
 
+## Dia 7: Análise HTTP e API REST
 
+### Mapa mental API
+
+Atividade complementar:
+
+![MindMap](https://github.com/RauberDev/Sprint-1/assets/123962523/4352f449-9938-4555-a732-bc23f9f309f6)
 
 
 
