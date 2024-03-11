@@ -331,6 +331,8 @@ Atividade complementar:
 
 ![MindMap](https://github.com/RauberDev/Sprint-1/assets/123962523/4352f449-9938-4555-a732-bc23f9f309f6)
 
+## Dia 8: Introdução ao Postman
+
 
 
 
