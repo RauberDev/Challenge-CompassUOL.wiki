@@ -233,3 +233,67 @@ Realizei todos os testes exatamente igual ao video e todos funcionaram perfeitam
 
 ![jira](https://github.com/RauberDev/Sprint-1/assets/123962523/be65f6cb-a65b-4bc4-ad8c-10f7af87899d)
 
+## Dia 6: Introdução às atividades de análise de teste & Priorização em diferentes aplicações
+
+### Vídeo 1: Como ser um Analista de QA de Sucesso!
+
+"Analista QA é o responsável pelas atividades que garantem a qualidade nos processos de desenvolvimento"
+
+Responsabilidades de um QA:
+
+* Domínio de Arquitetura do Projeto;
+
+* Planejar a estratégia de testes;
+
+* Executar todos os tipos de testes;
+
+* Análise de prós e contras dos planos de testes;
+
+* Análise e revisão de códigos;
+
+* Catalogar, periciar e documentar evidências;
+
+* Configurar e criar processos;
+
+* Conhecimentos técnicos da infra estrutura;
+
+* Análise e documentação de questões e feedbacks.
+
+[Vídeo 1](https://www.youtube.com/watch?v=eCmIALYTqPk)
+
+### Vídeo 2: Priorização em diferentes aplicações. PT. 1
+
+O vídeo apresenta testes necessários e essenciais para o funcionamento do site. Por exemplo:
+
+* Se o produto vai para a sacola;
+
+* Se o fluxo de acesso à página te impede de adicionar um item na sacola;
+
+* Verificar se cadastrar o endereço, forma de entrega, forma de pagamento, realizar pagamento, etc está funcionando tudo corretamente.
+
+Se o fluxo não funcionar corretamente ele bloqueia toda a realização do pedido.
+
+[Vídeo 2](https://compasso.sharepoint.com/:v:/r/sites/qa/pb/java/Documentos%20Compartilhados/Sprint%202/01%20prioriza%C3%A7%C3%A3o%20de%20testes%20pt%201.mp4?csf=1&web=1&e=MqTuen&nav=eyJwbGF5YmFja09wdGlvbnMiOnt9LCJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTaGFyZVBvaW50RmlsZVZpZXdlciIsInJlZmVycmFsTW9kZSI6Im1pcyIsInJlZmVycmFsVmlldyI6InBvc3Ryb2xsLWNvcHlsaW5rIiwicmVmZXJyYWxQbGF5YmFja1Nlc3Npb25JZCI6IjRiNjJhNjIxLWFiOGQtNDBkNi05OGY4LWEwYTVlZmNjMjlkMyJ9fQ%3D%3D)
+
+### Vídeo 3: Priorização em diferentes aplicações. PT. 2
+
+O vídeo apresenta que em um site de pontos deve permitir que as pessoas possam comprar pontos e transferir pontos.
+
+Além disso as pessoas devem conseguir resgatar dinheiro a partir dos pontos.
+
+[Vídeo 3](https://compasso.sharepoint.com/:v:/r/sites/qa/pb/java/Documentos%20Compartilhados/Sprint%202/02%20prioriza%C3%A7%C3%A3o%20de%20testes%20pt%202.mp4?csf=1&web=1&e=spRNZu&nav=eyJwbGF5YmFja09wdGlvbnMiOnt9LCJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTaGFyZVBvaW50RmlsZVZpZXdlciIsInJlZmVycmFsTW9kZSI6Im1pcyIsInJlZmVycmFsVmlldyI6InBvc3Ryb2xsLWNvcHlsaW5rIiwicmVmZXJyYWxQbGF5YmFja1Nlc3Npb25JZCI6IjM3YTlmYTliLWYwYmUtNDhkZi04NmZiLWE0ZWYzOGM0MGI2NiJ9fQ%3D%3D)
+
+### Vídeo 4: Priorização em diferentes aplicações. PT. 3
+
+O vídeo apresenta o segmento da telefonia. Os portais online como a Vivo, tentam criar um atendimento on-line como se fosse algo físico.
+
+Por exemplo o autoatendimento, eles disponibilizam a 2° via de conta móvel ou fixa, consulta de saldo, ativação da Conta Digital, recarga, etc.
+
+[Vídeo 4](https://compasso.sharepoint.com/:v:/r/sites/qa/pb/java/Documentos%20Compartilhados/Sprint%202/03%20prioriza%C3%A7%C3%A3o%20de%20testes%20pt%203.mp4?csf=1&web=1&e=uXuX93&nav=eyJwbGF5YmFja09wdGlvbnMiOnt9LCJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTaGFyZVBvaW50RmlsZVZpZXdlciIsInJlZmVycmFsTW9kZSI6Im1pcyIsInJlZmVycmFsVmlldyI6InBvc3Ryb2xsLWNvcHlsaW5rIiwicmVmZXJyYWxQbGF5YmFja1Nlc3Npb25JZCI6IjZmZDg2MTNhLWJkMDctNDQ1My1iM2I2LWY5OTM5YzQ5ZWM5NSJ9fQ%3D%3D)
+
+### Vídeo 5: Priorização em diferentes aplicações. PT. 4
+
+O vídeo 5 apresenta a priorização dentro de demandas. Dentro de cada demanda específica já será necessário que seja determinado quais vão ser prioritários dentro de cada demanda
+
+[Vídeo 5](https://compasso.sharepoint.com/:v:/r/sites/qa/pb/java/Documentos%20Compartilhados/Sprint%202/04%20prioriza%C3%A7%C3%A3o%20de%20testes%20pt%204.mp4?csf=1&web=1&e=Ll3gNJ&nav=eyJwbGF5YmFja09wdGlvbnMiOnt9LCJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTaGFyZVBvaW50RmlsZVZpZXdlciIsInJlZmVycmFsTW9kZSI6Im1pcyIsInJlZmVycmFsVmlldyI6InBvc3Ryb2xsLWNvcHlsaW5rIiwicmVmZXJyYWxQbGF5YmFja1Nlc3Npb25JZCI6IjExOTQ4OGViLWM5OTUtNDU3MC05YmM1LWY0MDUwZDA3ZmM3YyJ9fQ%3D%3D)
+
