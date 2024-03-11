@@ -297,3 +297,35 @@ O vídeo 5 apresenta a priorização dentro de demandas. Dentro de cada demanda 
 
 [Vídeo 5](https://compasso.sharepoint.com/:v:/r/sites/qa/pb/java/Documentos%20Compartilhados/Sprint%202/04%20prioriza%C3%A7%C3%A3o%20de%20testes%20pt%204.mp4?csf=1&web=1&e=Ll3gNJ&nav=eyJwbGF5YmFja09wdGlvbnMiOnt9LCJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTaGFyZVBvaW50RmlsZVZpZXdlciIsInJlZmVycmFsTW9kZSI6Im1pcyIsInJlZmVycmFsVmlldyI6InBvc3Ryb2xsLWNvcHlsaW5rIiwicmVmZXJyYWxQbGF5YmFja1Nlc3Npb25JZCI6IjExOTQ4OGViLWM5OTUtNDU3MC05YmM1LWY0MDUwZDA3ZmM3YyJ9fQ%3D%3D)
 
+### Vídeo 6: Atividade
+
+* Passo 1
+
+![passo](https://github.com/RauberDev/Sprint-1/assets/123962523/69a95ac5-760f-4eec-97ec-d34a66b56557)
+
+* Passo 2
+
+![passo2](https://github.com/RauberDev/Sprint-1/assets/123962523/dfa2ed0b-09ca-4b38-94b0-a4ef089cc36a)
+
+* Passo 3
+
+![passo3](https://github.com/RauberDev/Sprint-1/assets/123962523/6c106333-d67f-47a6-9804-626560686908)
+
+* Passo 4
+
+![passo4](https://github.com/RauberDev/Sprint-1/assets/123962523/e3bcd04c-34b7-44e3-a885-d9e94d46a854)
+
+* Passo 5
+
+![passo5](https://github.com/RauberDev/Sprint-1/assets/123962523/27bb8864-6c12-4216-be34-1c2aae15c447)
+
+* Passo 6
+
+![passo6](https://github.com/RauberDev/Sprint-1/assets/123962523/d1fbab2c-c9b9-40b7-884f-b61c41dca8a7)
+
+
+
+
+
+
+
