@@ -333,6 +333,21 @@ Atividade complementar:
 
 ## Dia 8: Introdução ao Postman
 
+### ATIVIDADE:
+
+1) 
+![questao1](https://github.com/RauberDev/Sprint-1/assets/123962523/3475e8bb-f4f4-4103-9c29-0f88ce3faf39)
+
+2)
+![questao2](https://github.com/RauberDev/Sprint-1/assets/123962523/968ff3d7-2a69-4e32-8e6a-d15bc0500b56)
+
+3)
+
+![questao3](https://github.com/RauberDev/Sprint-1/assets/123962523/d92a5680-09eb-41df-ab1c-071c744efb35)
+
+
+
+
 
 
 
