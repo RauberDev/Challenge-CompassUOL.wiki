@@ -345,7 +345,7 @@ Atividade complementar:
 
 ![questao3](https://github.com/RauberDev/Sprint-1/assets/123962523/d92a5680-09eb-41df-ab1c-071c744efb35)
 
-
+As questões 4, 5 e 6 para mim não funcionaram, apenas apareciam erros que nas três primeiras questões não apareciam.
 
 
 
